@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naveen Raj Portfolio</title>
+
+  <!-- AOS Library -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Dark Mode Toggle -->
+  <div class="theme-toggle">
+    <label>
+      <input type="checkbox" id="darkModeToggle">
+      Dark Mode
+    </label>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">NaveenPortfolio</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home / About Me -->
+  <section id="home" class="section home-section" data-aos="fade-up">
+    <div class="home-content">
+      <h1>Hello, I'm <span>Naveen Raj</span></h1>
+      <p>Mechanical Engineer | AI Tools for Coding | Mechanical Design</p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section projects-section" data-aos="fade-up">
+    <h2>Projects</h2>
+    <div class="projects-container">
+      <div class="project-card" data-aos="zoom-in">
+        <h3>3D Gear Simulator</h3>
+        <p>A slider-crank and gear simulation built with Three.js</p>
+      </div>
+      <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+        <h3>Portfolio Website</h3>
+        <p>This website showcasing my skills and projects</p>
+      </div>
+      <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+        <h3>Stock Prediction App</h3>
+        <p>AI-assisted stock prediction tool</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills / Resume -->
+  <section id="skills" class="section skills-section" data-aos="fade-up">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <div class="skill" data-aos="flip-left">AI Tools for Coding</div>
+      <div class="skill" data-aos="flip-left" data-aos-delay="100">Mechanical Design</div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section" data-aos="fade-up">
+    <h2>Contact Me</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <p><strong>Name:</strong> Naveen Raj</p>
+        <p><strong>Email:</strong> naveencr915@gmail.com</p>
+        <p><strong>Mobile:</strong> 8270128742</p>
+      </div>
+
+      <form action="https://formspree.io/f/yourFormID" method="POST" class="contact-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- JS Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
